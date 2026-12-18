@@ -153,6 +153,7 @@ const translations = {
     "contact.title": "Обсудим работу или проект?",
     "contact.sub": "Открыт к предложениям по автоматизации, внедрению ИИ и управлению digital-проектами.",
     "contact.tg": "Написать в Telegram",
+    "contact.cases": "Все кейсы на GitHub",
     "footer.copy": "© 2026 Сергей Восканян",
     "footer.subtitle": "Внедрение ИИ и автоматизация бизнес-процессов",
     "lang.label": "Выбор языка"
@@ -311,6 +312,7 @@ const translations = {
     "contact.title": "Let’s talk about a role or project",
     "contact.sub": "Open to opportunities in automation, AI implementation, and digital project management.",
     "contact.tg": "Message on Telegram",
+    "contact.cases": "All cases on GitHub",
     "footer.copy": "© 2026 Sergey Voskanyan",
     "footer.subtitle": "AI Implementation & Business Process Automation",
     "lang.label": "Language"
