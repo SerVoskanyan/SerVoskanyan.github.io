@@ -1,5 +1,5 @@
-# Сергей Восканян — Portfolio
+# Portfolio
 
-**https://servoskanyan.github.io/**
+Static Russian and English professional portfolio for Sergey Voskanyan.
 
-AI Automation Architect · кейсы, опыт, контакты.
+Local preview: run a static HTTP server in this directory.

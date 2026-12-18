@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://servoskanyan.github.io/sitemap.xml
